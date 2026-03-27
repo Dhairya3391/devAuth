@@ -1,0 +1,8 @@
+[workspace]
+members = ["backend/*", "frontend/*"]
+
+[install]
+linkWorkspacePackages = true
+
+[run]
+bun = true

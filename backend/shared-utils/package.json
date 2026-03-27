@@ -1,0 +1,31 @@
+{
+  "name": "@devauth/shared-utils",
+  "version": "1.0.0",
+  "description": "Shared utilities for DevAuth platform services",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "build": "bun build ./src/index.ts --outdir dist --target bun",
+    "test": "bun test",
+    "test:watch": "bun test --watch",
+    "test:coverage": "bun test --coverage"
+  },
+  "keywords": [
+    "devauth",
+    "utilities",
+    "shared"
+  ],
+  "author": "DevAuth Team",
+  "license": "MIT",
+  "dependencies": {
+    "bullmq": "^4.0.0",
+    "winston": "^3.8.2",
+    "zod": "^3.21.4"
+  },
+  "engines": {
+    "bun": ">=1.1.12"
+  }
+}

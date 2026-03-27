@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-black: 210 11% 4%;
+  --color-rose-quartz: 283 4% 65%;
+  --color-seasalt: 140 16% 96%;
+  --color-davys-gray: 214 4% 35%;
+  --color-eerie-black: 130 8% 15%;
+}
+
+@layer base {
+  body {
+    @apply bg-seasalt text-black;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    body {
+      @apply bg-eerie-black text-seasalt;
+    }
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-black text-seasalt px-4 py-2 rounded-md hover:bg-davys-gray transition-colors;
+  }
+
+  .btn-secondary {
+    @apply bg-rose-quartz text-black px-4 py-2 rounded-md hover:bg-davys-gray transition-colors;
+  }
+
+  .card {
+    @apply bg-white dark:bg-eerie-black rounded-lg shadow-md p-6;
+  }
+
+  .input {
+    @apply border border-davys-gray rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-black;
+  }
+}

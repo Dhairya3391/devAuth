@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "baseUrl": ".",
+    "paths": {
+      "@devauth/api-gateway/*": ["backend/api-gateway/src/*"],
+      "@devauth/api-gateway": ["backend/api-gateway/src/index.ts"],
+      "@devauth/analysis-service/*": ["backend/analysis-service/src/*"],
+      "@devauth/analysis-service": ["backend/analysis-service/src/index.ts"],
+      "@devauth/queue-workers/*": ["backend/queue-workers/src/*"],
+      "@devauth/queue-workers": ["backend/queue-workers/src/index.ts"],
+      "@devauth/shared-utils/*": ["backend/shared-utils/src/*"],
+      "@devauth/shared-utils": ["backend/shared-utils/src/index.ts"],
+      "@devauth/integration-service/*": ["backend/integration-service/src/*"],
+      "@devauth/integration-service": [
+        "backend/integration-service/src/index.ts"
+      ]
+    },
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "esModuleInterop": true,
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "types": ["bun-types"],
+    "useUnknownInCatchVariables": false
+  },
+  "include": ["backend/**/*", "frontend/**/*", "scripts/**/*"],
+  "exclude": ["node_modules"]
+}

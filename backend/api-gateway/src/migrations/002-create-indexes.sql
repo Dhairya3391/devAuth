@@ -1,0 +1,19 @@
+-- Performance indexes
+CREATE INDEX IF NOT EXISTS idx_users_email ON users(email);
+CREATE INDEX IF NOT EXISTS idx_users_role ON users(role);
+CREATE INDEX IF NOT EXISTS idx_organizations_slug ON organizations(slug);
+CREATE INDEX IF NOT EXISTS idx_candidates_github_username ON candidates(github_username);
+CREATE INDEX IF NOT EXISTS idx_candidates_organization_id ON candidates(organization_id);
+CREATE INDEX IF NOT EXISTS idx_repositories_candidate_id ON repositories(candidate_id);
+CREATE INDEX IF NOT EXISTS idx_repositories_provider ON repositories(provider);
+CREATE INDEX IF NOT EXISTS idx_analysis_results_candidate_id ON analysis_results(candidate_id);
+CREATE INDEX IF NOT EXISTS idx_analysis_results_created_at ON analysis_results(created_at);
+CREATE INDEX IF NOT EXISTS idx_candidate_pipelines_organization_id ON candidate_pipelines(organization_id);
+CREATE INDEX IF NOT EXISTS idx_pipeline_candidates_pipeline_id ON pipeline_candidates(pipeline_id);
+CREATE INDEX IF NOT EXISTS idx_pipeline_candidates_candidate_id ON pipeline_candidates(candidate_id);
+CREATE INDEX IF NOT EXISTS idx_integrations_organization_id ON integrations(organization_id);
+CREATE INDEX IF NOT EXISTS idx_integrations_type ON integrations(type);
+CREATE INDEX IF NOT EXISTS idx_payment_plans_organization_id ON payment_plans(organization_id);
+CREATE INDEX IF NOT EXISTS idx_invoices_organization_id ON invoices(organization_id);
+CREATE INDEX IF NOT EXISTS idx_audit_logs_organization_id ON audit_logs(organization_id);
+CREATE INDEX IF NOT EXISTS idx_audit_logs_created_at ON audit_logs(created_at);
